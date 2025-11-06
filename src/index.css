@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+/* Your Global Variables */
+:root {
+  --bg: #f9f9f9;
+  --card: #ffffff;
+  --text: #111827;
+  --muted: #6b7280;
+  --primary: #1a73e8;
+  --accent: #22c55e;
+}
+
+[data-theme="dark"] {
+  --bg: #0f1724;
+  --card: #0b1220;
+  --text: #e6eef8;
+  --muted: #9fb0c8;
+  --primary: #2b86ff;
+  --accent: #22c55e;
+}
+
+html,
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: Inter, system-ui, sans-serif;
+}
